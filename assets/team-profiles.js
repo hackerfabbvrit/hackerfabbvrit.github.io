@@ -131,7 +131,7 @@ window.HACKERFAB_TEAM = [
     "institution": ""
   },
   {
-    "id": "e-naga-muni-ranvitha",
+    "id": "e-muni-naga-ranvitha",
     "name": "E Muni Naga Ranvitha",
     "group": "students",
     "role": "Year 2 · CHE",
