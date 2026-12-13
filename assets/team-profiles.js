@@ -17,7 +17,7 @@ window.HACKERFAB_TEAM = [
     "role": "Year 3 · ECE",
     "department": "Electronics & Communication Engineering",
     "photo": "",
-    "linkedin": "https://www.linkedin.com/in/abhigna-chilakapati-97aa5234a?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+    "linkedin": "https://www.linkedin.com/in/abhigna-chilakapati-97aa5234a",
     "institution": ""
   },
   {
