@@ -17,7 +17,7 @@ window.HACKERFAB_TEAM = [
     "role": "Year 3 · ECE",
     "department": "Electronics & Communication Engineering",
     "photo": "",
-    "linkedin": "",
+    "linkedin": "https://www.linkedin.com/in/abhigna-chilakapati-97aa5234a?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     "institution": ""
   },
   {
@@ -187,7 +187,7 @@ window.HACKERFAB_TEAM = [
     "role": "Faculty mentor",
     "department": "Electronics & Communication Engineering",
     "photo": "assets/people/faculty-pavan.webp",
-    "linkedin": "https://www.linkedin.com/in/pavankumar-bikki-a2481879/",
+    "linkedin": "",
     "institution": "https://bvrit.ac.in/faculty/pavankumar-b/"
   },
   {
