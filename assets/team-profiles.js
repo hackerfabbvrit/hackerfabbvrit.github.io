@@ -132,7 +132,7 @@ window.HACKERFAB_TEAM = [
   },
   {
     "id": "e-naga-muni-ranvitha",
-    "name": "E Naga Muni Ranvitha",
+    "name": "E Muni Naga Ranvitha",
     "group": "students",
     "role": "Year 2 · CHE",
     "department": "Chemical Engineering",
