@@ -91,16 +91,6 @@ window.HACKERFAB_TEAM = [
     "institution": ""
   },
   {
-    "id": "pabba-rishikesh",
-    "name": "Pabba Rishikesh",
-    "group": "students",
-    "role": "Year 2 · ME",
-    "department": "Mechanical Engineering",
-    "photo": "",
-    "linkedin": "https://www.linkedin.com/in/pabba-rishikesh-944422410/",
-    "institution": ""
-  },
-  {
     "id": "rukkalkar-sanjana",
     "name": "Rukkalkar Sanjana",
     "group": "students",
@@ -108,16 +98,6 @@ window.HACKERFAB_TEAM = [
     "department": "Mechanical Engineering",
     "photo": "",
     "linkedin": "https://www.linkedin.com/in/sanjana-rukkalkar-6952b9404/",
-    "institution": ""
-  },
-  {
-    "id": "m-tejaswini",
-    "name": "M. Tejaswini",
-    "group": "students",
-    "role": "Year 2 · EEE",
-    "department": "Electrical & Electronics Engineering",
-    "photo": "",
-    "linkedin": "",
     "institution": ""
   },
   {
