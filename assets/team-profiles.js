@@ -112,12 +112,12 @@ window.HACKERFAB_TEAM = [
   },
   {
     "id": "e-muni-naga-ranvitha",
-    "name": "E Muni Naga Ranvitha",
+    "name": "Muni Naga Ranvitha Enamandram",
     "group": "students",
     "role": "Year 2 · CHE",
     "department": "Chemical Engineering",
     "photo": "",
-    "linkedin": "https://www.linkedin.com/in/ranvitha-enamandram-176475431/",
+    "linkedin": "https://www.linkedin.com/in/muni-naga-ranvitha-enamandram-176475431?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "institution": ""
   },
   {
