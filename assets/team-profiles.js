@@ -6,7 +6,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 3 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "",
+    "photo": "assets/people/akanksha.jpeg",
     "linkedin": "https://in.linkedin.com/in/akanksha-nalla-57696234a",
     "institution": ""
   },
@@ -16,7 +16,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 3 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "",
+    "photo": "assets/people/abhigna.jpeg",
     "linkedin": "https://www.linkedin.com/in/abhigna-chilakapati-97aa5234a",
     "institution": ""
   },
@@ -26,7 +26,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 3 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "",
+    "photo": "assets/people/shiva prasad.jpeg",
     "linkedin": "https://www.linkedin.com/in/shiva-prasad-baira-8b1472315/",
     "institution": ""
   },
@@ -36,7 +36,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 3 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "",
+    "photo": "assets/people/esther.jpeg",
     "linkedin": "https://www.linkedin.com/in/talari-anunaya-esther-83298033b/",
     "institution": ""
   },
@@ -46,7 +46,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 2 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "",
+    "photo": "assets/people/vignesh.jpeg",
     "linkedin": "https://www.linkedin.com/in/vignesh-kumar-kalakonda-b2017b339/",
     "institution": ""
   },
@@ -56,7 +56,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 2 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "",
+    "photo": "assets/people/bhuvana.jpeg",
     "linkedin": "https://www.linkedin.com/in/bhuvana-kommireddy-97a06441a/",
     "institution": ""
   },
@@ -66,7 +66,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 2 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "",
+    "photo": "assets/people/Bhuvana.M.jpeg",
     "linkedin": "https://www.linkedin.com/in/bhuvana-mallavolu-048817388/",
     "institution": ""
   },
@@ -76,7 +76,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 2 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "",
+    "photo": "assets/people/suhotri.jpeg",
     "linkedin": "https://www.linkedin.com/in/suhotri-nannapu-1603a8387/",
     "institution": ""
   },
@@ -86,7 +86,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 2 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "",
+    "photo": "assets/people/vikas.jpeg",
     "linkedin": "https://www.linkedin.com/in/vema-vikas-a932a641b/",
     "institution": ""
   },
@@ -106,7 +106,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 2 · EEE",
     "department": "Electrical & Electronics Engineering",
-    "photo": "",
+    "photo": "assets/people/pranav.jpeg",
     "linkedin": "https://www.linkedin.com/in/pranav-reddy-c-s-n-v-8804ab3b6/",
     "institution": ""
   },
@@ -116,7 +116,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 2 · CHE",
     "department": "Chemical Engineering",
-    "photo": "",
+    "photo": "assets/people/ranvitha.jpeg",
     "linkedin": "https://www.linkedin.com/in/muni-naga-ranvitha-enamandram-176475431?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     "institution": ""
   },
