@@ -96,7 +96,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 2 · ME",
     "department": "Mechanical Engineering",
-    "photo": "",
+    "photo": "assets/people/sanjana.jpeg",
     "linkedin": "https://www.linkedin.com/in/sanjana-rukkalkar-6952b9404/",
     "institution": ""
   },
