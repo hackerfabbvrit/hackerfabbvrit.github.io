@@ -26,7 +26,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 3 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "assets/people/shiva prasad.jpeg",
+    "photo": "assets/people/shiva.jpeg",
     "linkedin": "https://www.linkedin.com/in/shiva-prasad-baira-8b1472315/",
     "institution": ""
   },
