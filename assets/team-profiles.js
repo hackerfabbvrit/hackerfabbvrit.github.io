@@ -6,7 +6,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 3 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "assets/people/akanksha.jpeg",
+    "photo": "assets/people/akanksha nalla.jpeg",
     "linkedin": "https://in.linkedin.com/in/akanksha-nalla-57696234a",
     "institution": ""
   },
