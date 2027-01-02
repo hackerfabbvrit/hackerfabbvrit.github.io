@@ -106,7 +106,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 2 · EEE",
     "department": "Electrical & Electronics Engineering",
-    "photo": "assets/people/pranav.jpeg",
+    "photo": "assets/people/pranav reddy.jpeg",
     "linkedin": "https://www.linkedin.com/in/pranav-reddy-c-s-n-v-8804ab3b6/",
     "institution": ""
   },
