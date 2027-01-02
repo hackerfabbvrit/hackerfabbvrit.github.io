@@ -36,7 +36,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 3 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "assets/people/esther.jpeg",
+    "photo": "assets/people/anunaya.jpeg",
     "linkedin": "https://www.linkedin.com/in/talari-anunaya-esther-83298033b/",
     "institution": ""
   },
