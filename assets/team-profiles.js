@@ -66,7 +66,7 @@ window.HACKERFAB_TEAM = [
     "group": "students",
     "role": "Year 2 · ECE",
     "department": "Electronics & Communication Engineering",
-    "photo": "assets/people/bhuvana m.jpeg",
+    "photo": "assets/people/bhuvana mallavolu.jpeg",
     "linkedin": "https://www.linkedin.com/in/bhuvana-mallavolu-048817388/",
     "institution": ""
   },
